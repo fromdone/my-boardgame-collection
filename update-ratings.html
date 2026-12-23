@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BGG 평점·순위 갱신 · 보드게임 선반</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./update-ratings.css">
+  <script src="./update-ratings.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">⚄</span><span>보드게임 선반</span></a>
+    <a class="back-link" href="./">← 컬렉션으로</a>
+  </header>
+  <main class="update-page">
+    <p class="eyebrow">COLLECTION MAINTENANCE</p>
+    <h1>BGG 평점·순위 <em>갱신하기.</em></h1>
+    <p class="update-intro">BGG에서 다운로드한 전체 게임 CSV 또는 ZIP을 선택하세요. 이 도구는 브라우저 안에서만 파일을 읽고, 결과를 새 게임 데이터 파일로 내려줍니다. 보드라이프 평점과 내 코멘트는 유지됩니다.</p>
+
+    <section class="update-panel" aria-labelledby="step-one">
+      <div class="step-head"><span>01</span><h2 id="step-one">파일 선택</h2></div>
+      <p><a href="https://boardgamegeek.com/data_dumps/bg_ranks" target="_blank" rel="noopener noreferrer">BGG 전체 게임 데이터 페이지 ↗</a>에서 최신 파일을 받으세요. ZIP을 그대로 선택해도 됩니다.</p>
+      <label class="upload-label">BGG CSV 또는 ZIP <input id="bgg-file" type="file" accept=".zip,.csv,text/csv,application/zip"></label>
+      <p id="upload-status" class="status" role="status">아직 선택한 파일이 없습니다.</p>
+      <details class="local-data">
+        <summary>로컬 파일로 이 도구를 열었다면</summary>
+        <p>GitHub Pages에서는 목록을 자동으로 읽습니다. 컴퓨터에서 HTML 파일을 직접 열었거나 불러오기에 실패했다면, 레포의 data/games.json 파일도 선택해 주세요.</p>
+        <label class="upload-label secondary">내 게임 데이터 JSON <input id="games-file" type="file" accept=".json,application/json"></label>
+      </details>
+    </section>
+
+    <section id="review-panel" class="update-panel" aria-labelledby="step-two" hidden>
+      <div class="step-head"><span>02</span><h2 id="step-two">게임 확인</h2></div>
+      <p id="match-summary" class="match-summary"></p>
+      <p class="helper">BGG ID로 연결된 게임과 이름·연도로 정확히 일치한 게임은 자동으로 처리합니다. 아래에 남은 게임은 영문 게임명이나 BGG 게임 주소의 숫자 ID로 찾아 연결할 수 있습니다. 이름만 비슷한 게임은 자동 선택하지 않습니다.</p>
+      <div id="unmatched-list" class="unmatched-list"></div>
+    </section>
+
+    <section id="download-panel" class="update-panel" aria-labelledby="step-three" hidden>
+      <div class="step-head"><span>03</span><h2 id="step-three">결과 저장</h2></div>
+      <p>확인한 게임의 BGG 평균 평점과 전체 순위를 함께 갱신합니다. 내려받은 파일을 레포의 data/games.json과 교체해 올리면 사이트에 반영됩니다.</p>
+      <button id="download-button" class="random-button" type="button">갱신된 games.json 다운로드 ↓</button>
+      <p class="helper">이 페이지는 공개되어도 다른 사람이 사이트 데이터를 바꿀 수 없습니다. 다운로드한 파일을 레포에 올릴 권한은 재준님에게만 있습니다.</p>
+    </section>
+  </main>
+  <footer class="footer"><span>⚄ &nbsp; 보드게임 선반</span><span>BGG 평점 데이터는 BoardGameGeek에서 제공</span></footer>
+</body>
+</html>

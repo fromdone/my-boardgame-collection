@@ -1,0 +1,3530 @@
+{
+  "updated": "2026-12-22",
+  "games": [
+    {
+      "id": "game-001",
+      "title": "7원더스",
+      "year": 2010,
+      "players": {
+        "min": 2,
+        "max": 7,
+        "recommended": []
+      },
+      "weight": 2.31,
+      "ratings": {
+        "bgg": 7.65865,
+        "boardlife": 7.7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 119
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 68448,
+      "bggName": "7 Wonders",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "드래프팅",
+        "세트 컬렉션"
+      ],
+      "summary": "서로 다른 문명 발전 카드를 골라 자신의 도시를 키우는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-002",
+      "title": "7원더스 대결",
+      "year": 2015,
+      "players": {
+        "min": 2,
+        "max": 2,
+        "recommended": []
+      },
+      "weight": 2.23,
+      "ratings": {
+        "bgg": 8.07145,
+        "boardlife": 8.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 24
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 173346,
+      "bggName": "7 Wonders Duel",
+      "availability": "in_hand",
+      "genre": "대결",
+      "mechanics": [
+        "드래프팅",
+        "세트 컬렉션"
+      ],
+      "summary": "상대와 카드를 나눠 고르며 세 가지 승리 조건을 견제하는 2인 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-003",
+      "title": "가이아 프로젝트",
+      "year": 2017,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 4.4,
+      "ratings": {
+        "bgg": 8.34593,
+        "boardlife": 8.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 13
+      },
+      "expansions": [
+        {
+          "name": "잃어버린 함대",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 220308,
+      "bggName": "Gaia Project",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "엔진 빌딩",
+        "지역 영향력"
+      ],
+      "summary": "서로 다른 세력으로 우주를 개척하고 기술을 발전시키는 전략 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-004",
+      "title": "갱스터",
+      "year": 2024,
+      "players": {
+        "min": 3,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.56,
+      "ratings": {
+        "bgg": 7.54346,
+        "boardlife": 7.7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 347
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 411567,
+      "bggName": "The Gang",
+      "availability": "in_hand",
+      "genre": "협력",
+      "mechanics": [
+        "트릭테이킹",
+        "협상"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-005",
+      "title": "그랜드 오스트리아 호텔",
+      "year": 2015,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.2,
+      "ratings": {
+        "bgg": 7.96219,
+        "boardlife": 8.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 68
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 182874,
+      "bggName": "Grand Austria Hotel",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "일꾼 놓기",
+        "자원 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-006",
+      "title": "그레이트 웨스턴 트레일 (1판)",
+      "year": 2016,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.7,
+      "ratings": {
+        "bgg": 8.13778,
+        "boardlife": 7.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 21
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 193738,
+      "bggName": "Great Western Trail",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "덱 빌딩",
+        "경로 구축"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-007",
+      "title": "그레이트 웨스턴 트레일: 뉴질랜드",
+      "year": 2023,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.99,
+      "ratings": {
+        "bgg": 8.43085,
+        "boardlife": 8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 73
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 380607,
+      "bggName": "Great Western Trail: New Zealand",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "덱 빌딩",
+        "경로 구축"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-008",
+      "title": "그림 도둑들",
+      "year": 2021,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.23,
+      "ratings": {
+        "bgg": 6.8078,
+        "boardlife": 6.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 3380
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 341935,
+      "bggName": "Art Robbery",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "세트 컬렉션",
+        "눈치 싸움"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-009",
+      "title": "너도나도 파티",
+      "year": 2018,
+      "players": {
+        "min": 3,
+        "max": 12,
+        "recommended": []
+      },
+      "weight": 1,
+      "ratings": {
+        "bgg": 7.06298,
+        "boardlife": 7.4,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 5285
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 261614,
+      "bggName": "Unanimo Party",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "단어 연상"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-010",
+      "title": "노 터치 크라켄 딜럭스",
+      "year": 2017,
+      "players": {
+        "min": 4,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.15,
+      "ratings": {
+        "bgg": 7.33949,
+        "boardlife": 7.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 3335
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 253786,
+      "bggName": "Don't Mess with Cthulhu Deluxe",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "정체 은닉",
+        "블러핑"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-011",
+      "title": "당나귀 다리",
+      "year": 2011,
+      "players": {
+        "min": 3,
+        "max": 12,
+        "recommended": []
+      },
+      "weight": 1.7,
+      "ratings": {
+        "bgg": 6.98647,
+        "boardlife": 6.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 5708
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 90009,
+      "bggName": "Eselsbrücke",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "기억력",
+        "단어 연상"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-012",
+      "title": "더 리치 앤 더 굿",
+      "year": 2008,
+      "players": {
+        "min": 3,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 2.16,
+      "ratings": {
+        "bgg": 7.15076,
+        "boardlife": 7.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1675
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 45,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 38863,
+      "bggName": "The Rich and the Good",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "경매",
+        "주식 투자"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-013",
+      "title": "덱커스",
+      "year": 2025,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.75,
+      "ratings": {
+        "bgg": 8.05194,
+        "boardlife": 8.4,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1622
+      },
+      "expansions": [
+        {
+          "name": "확장성",
+          "availability": "preordered"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 443306,
+      "bggName": "Deckers",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "덱 빌딩"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-014",
+      "title": "도미니언",
+      "year": 2008,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.35,
+      "ratings": {
+        "bgg": 7.59669,
+        "boardlife": 7.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 147
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 36218,
+      "bggName": "Dominion",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "덱 빌딩"
+      ],
+      "summary": "시장에서 카드를 구입해 덱을 강화하고 승점을 모으는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-015",
+      "title": "듄: 임페리움",
+      "year": 2020,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.07,
+      "ratings": {
+        "bgg": 8.40482,
+        "boardlife": 7.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 6
+      },
+      "expansions": [
+        {
+          "name": "불멸",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 316554,
+      "bggName": "Dune: Imperium",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "덱 빌딩",
+        "일꾼 놓기"
+      ],
+      "summary": "카드로 일꾼의 행동을 열고 아라키스의 세력 경쟁을 벌이는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-016",
+      "title": "듄: 임페리움 - 봉기",
+      "year": 2023,
+      "players": {
+        "min": 1,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 3.53,
+      "ratings": {
+        "bgg": 8.70135,
+        "boardlife": 8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 4
+      },
+      "expansions": [
+        {
+          "name": "혈통",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": "./images/covers/dune-uprising.webp",
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 397598,
+      "bggName": "Dune: Imperium – Uprising",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "덱 빌딩",
+        "일꾼 놓기"
+      ],
+      "summary": "듄 임페리움의 독립형 후속작으로, 첩보와 전투의 선택이 더해진 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-017",
+      "title": "딕싯: 디즈니 에디션",
+      "year": 2023,
+      "players": {
+        "min": 3,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.11,
+      "ratings": {
+        "bgg": 7.35081,
+        "boardlife": 7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1825
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 381308,
+      "bggName": "Dixit: Disney Edition",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "그림 연상",
+        "투표"
+      ],
+      "summary": "그림을 보고 연상한 답을 서로 비교하며 이야기를 나누는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-018",
+      "title": "딥 씨 크루",
+      "year": 2021,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 2.04,
+      "ratings": {
+        "bgg": 8.0265,
+        "boardlife": 7.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 49
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 324856,
+      "bggName": "The Crew: Mission Deep Sea",
+      "availability": "in_hand",
+      "genre": "협력",
+      "mechanics": [
+        "트릭테이킹",
+        "핸드 관리"
+      ],
+      "summary": "서로의 카드를 볼 수 없는 상태에서 임무를 완수하는 협력 트릭테이킹.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-019",
+      "title": "라스베가스",
+      "year": 2012,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.17,
+      "ratings": {
+        "bgg": 7.18566,
+        "boardlife": 7.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 633
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 117959,
+      "bggName": "Las Vegas",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "주사위",
+        "위험 감수"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-020",
+      "title": "란드 운터",
+      "year": 1997,
+      "players": {
+        "min": 3,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.52,
+      "ratings": {
+        "bgg": 6.78736,
+        "boardlife": 7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1682
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 1403,
+      "bggName": "Turn the Tide",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "트릭테이킹",
+        "위험 감수"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-021",
+      "title": "러브레터",
+      "year": 2012,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.18,
+      "ratings": {
+        "bgg": 7.22588,
+        "boardlife": 7.5,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 377
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 129622,
+      "bggName": "Love Letter",
+      "availability": "in_hand",
+      "genre": "대결",
+      "mechanics": [
+        "심리전",
+        "핸드 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-022",
+      "title": "레드룸",
+      "year": 2024,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.4,
+      "ratings": {
+        "bgg": 5.92857,
+        "boardlife": 6.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": null
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 442306,
+      "bggName": "Red Room",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "블러핑"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-023",
+      "title": "레디 셋 벳",
+      "year": 2022,
+      "players": {
+        "min": 2,
+        "max": 9,
+        "recommended": []
+      },
+      "weight": 1.31,
+      "ratings": {
+        "bgg": 7.47119,
+        "boardlife": 7.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 456
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 351040,
+      "bggName": "Ready Set Bet",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "주사위",
+        "베팅"
+      ],
+      "summary": "경마 결과를 지켜보며 실시간으로 베팅하는 파티 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-024",
+      "title": "레이스 포 더 갤럭시",
+      "year": 2007,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.99,
+      "ratings": {
+        "bgg": 7.73603,
+        "boardlife": 7.6,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 94
+      },
+      "expansions": [
+        {
+          "name": "첫 번째 아크",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 45,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 28143,
+      "bggName": "Race for the Galaxy",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "엔진 빌딩",
+        "핸드 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-025",
+      "title": "레이징 로봇",
+      "year": 2023,
+      "players": {
+        "min": 1,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 3.2,
+      "ratings": {
+        "bgg": 7.62208,
+        "boardlife": 7.4,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1457
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 60,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 366683,
+      "bggName": "Raising Robots",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "엔진 빌딩",
+        "일꾼 놓기"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-026",
+      "title": "레지스탕스 아발론",
+      "year": 2012,
+      "players": {
+        "min": 5,
+        "max": 10,
+        "recommended": []
+      },
+      "weight": 1.74,
+      "ratings": {
+        "bgg": 7.48935,
+        "boardlife": 7.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 241
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 128882,
+      "bggName": "The Resistance: Avalon",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "정체 은닉",
+        "추리"
+      ],
+      "summary": "숨은 역할을 추리하고 토론으로 진영의 임무를 결정하는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-027",
+      "title": "롱 샷: 다이스 게임",
+      "year": 2022,
+      "players": {
+        "min": 1,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.96,
+      "ratings": {
+        "bgg": 7.49778,
+        "boardlife": 6.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 381
+      },
+      "expansions": [
+        {
+          "name": "미니 확장 5종",
+          "quantity": 5
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 295374,
+      "bggName": "Long Shot: The Dice Game",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "주사위",
+        "베팅"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-028",
+      "title": "루미큐브",
+      "year": 1950,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.71,
+      "ratings": {
+        "bgg": 6.53867,
+        "boardlife": 7.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1744
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 811,
+      "bggName": "Rummikub",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "타일 놓기",
+        "세트 컬렉션"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-029",
+      "title": "루트",
+      "year": 2018,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.85,
+      "ratings": {
+        "bgg": 8.06808,
+        "boardlife": 7.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 34
+      },
+      "expansions": [
+        {
+          "name": "리버포크",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 237182,
+      "bggName": "Root",
+      "availability": "in_hand",
+      "genre": "전쟁",
+      "mechanics": [
+        "지역 영향력",
+        "비대칭 능력"
+      ],
+      "summary": "비대칭 세력들이 숲의 지배권을 다투는 전략 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-030",
+      "title": "르네상스의 거장들",
+      "year": 2019,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.14,
+      "ratings": {
+        "bgg": 7.08221,
+        "boardlife": 7.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1934
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 45,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 280453,
+      "bggName": "Masters of Renaissance: Lorenzo il Magnifico – The Card Game",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "엔진 빌딩",
+        "자원 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-031",
+      "title": "리빙 포레스트",
+      "year": 2021,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.22,
+      "ratings": {
+        "bgg": 7.21381,
+        "boardlife": 7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 774
+      },
+      "expansions": [
+        {
+          "name": "숲의 정령",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 40,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 328479,
+      "bggName": "Living Forest",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "덱 빌딩",
+        "위험 감수"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-032",
+      "title": "마법사와 움직이는 탑",
+      "year": 2022,
+      "players": {
+        "min": 1,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.59,
+      "ratings": {
+        "bgg": 7.32343,
+        "boardlife": 6.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 690
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 355483,
+      "bggName": "Wandering Towers",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "경로 구축",
+        "기억력"
+      ],
+      "summary": "움직이는 탑으로 마법사를 가리거나 이동시켜 목표를 달성하는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-033",
+      "title": "마블 챔피언스: 카드 게임",
+      "year": 2019,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.95,
+      "ratings": {
+        "bgg": 8.10398,
+        "boardlife": 7.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 52
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 60,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 285774,
+      "bggName": "Marvel Champions: The Card Game",
+      "availability": "in_hand",
+      "genre": "협력",
+      "mechanics": [
+        "덱 구성",
+        "핸드 관리"
+      ],
+      "summary": "히어로 덱을 구성해 시나리오의 빌런을 상대하는 협력 카드 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-034",
+      "title": "마음의 실타래",
+      "year": 2019,
+      "players": {
+        "min": 2,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.02,
+      "ratings": {
+        "bgg": 7.31502,
+        "boardlife": 6.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 985
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 327778,
+      "bggName": "ito",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "협력",
+        "숫자 추리"
+      ],
+      "summary": "숫자의 크기를 직접 말하지 않고 힌트로 서로의 순서를 맞추는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-035",
+      "title": "바보 타임",
+      "year": 2019,
+      "players": {
+        "min": 3,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.33,
+      "ratings": {
+        "bgg": 6.46042,
+        "boardlife": 6.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 11814
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 15,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 291008,
+      "bggName": "Fou Fou Fou!",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "순발력"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-036",
+      "title": "반지의 제왕: 가운데땅에서의 대결",
+      "year": 2024,
+      "players": {
+        "min": 2,
+        "max": 2,
+        "recommended": []
+      },
+      "weight": 2.06,
+      "ratings": {
+        "bgg": 8.35121,
+        "boardlife": 7.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 18
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 421006,
+      "bggName": "The Lord of the Rings: Duel for Middle-earth",
+      "availability": "in_hand",
+      "genre": "대결",
+      "mechanics": [
+        "지역 영향력",
+        "카드 드래프팅"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-037",
+      "title": "백로성",
+      "year": 2023,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.04,
+      "ratings": {
+        "bgg": 7.97539,
+        "boardlife": 8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 72
+      },
+      "expansions": [
+        {
+          "name": "말차",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 371942,
+      "bggName": "The White Castle",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "일꾼 놓기",
+        "자원 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-038",
+      "title": "뱀파이어 퀸",
+      "year": 2016,
+      "players": {
+        "min": 3,
+        "max": 12,
+        "recommended": []
+      },
+      "weight": 1.15,
+      "ratings": {
+        "bgg": 6.48148,
+        "boardlife": 6.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 6027
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 191073,
+      "bggName": "Vampire Queen",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "트릭테이킹"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-039",
+      "title": "버건디의 성",
+      "year": 2011,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.97,
+      "ratings": {
+        "bgg": 8.16397,
+        "boardlife": 8.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 17
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 84876,
+      "bggName": "The Castles of Burgundy",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "주사위",
+        "타일 놓기"
+      ],
+      "summary": "주사위 결과를 이용해 영지를 넓혀 가는 전략 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-040",
+      "title": "버라지",
+      "year": 2019,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 4.12,
+      "ratings": {
+        "bgg": 8.13017,
+        "boardlife": 8.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 39
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 251247,
+      "bggName": "Barrage",
+      "availability": "preordered",
+      "genre": "전략",
+      "mechanics": [
+        "일꾼 놓기",
+        "네트워크 구축"
+      ],
+      "summary": "댐과 수로를 건설해 물을 확보하고 전력을 생산하는 전략 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-041",
+      "title": "부두 프린스",
+      "year": 2017,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.62,
+      "ratings": {
+        "bgg": 7.08973,
+        "boardlife": 7.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 3035
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 234248,
+      "bggName": "Voodoo Prince",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "트릭테이킹"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-042",
+      "title": "블루 샌드 씨사이드",
+      "year": 2024,
+      "players": {
+        "min": 1,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.23,
+      "ratings": {
+        "bgg": 7.07448,
+        "boardlife": 7.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2477
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 406660,
+      "bggName": "Seaside",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "카드 드래프팅"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-043",
+      "title": "사보타지",
+      "year": 2004,
+      "players": {
+        "min": 3,
+        "max": 10,
+        "recommended": []
+      },
+      "weight": 1.32,
+      "ratings": {
+        "bgg": 6.53686,
+        "boardlife": 6.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1588
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 9220,
+      "bggName": "Saboteur",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "정체 은닉",
+        "경로 구축"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-044",
+      "title": "세티: 외계의 지성체를 찾아서",
+      "year": 2024,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.83,
+      "ratings": {
+        "bgg": 8.40976,
+        "boardlife": 8.5,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 14
+      },
+      "expansions": [
+        {
+          "name": "우주 기관",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": "./images/covers/seti.webp",
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 418059,
+      "bggName": "SETI: Search for Extraterrestrial Intelligence",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "엔진 빌딩",
+        "카드 드래프팅"
+      ],
+      "summary": "우주 탐사 기관을 성장시키며 외계 생명체의 흔적을 찾는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-045",
+      "title": "셀레스티아",
+      "year": 2015,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.32,
+      "ratings": {
+        "bgg": 6.91463,
+        "boardlife": 7.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1015
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 175117,
+      "bggName": "Celestia",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "위험 감수",
+        "협상"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-046",
+      "title": "스컬킹",
+      "year": 2013,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.73,
+      "ratings": {
+        "bgg": 7.52473,
+        "boardlife": 8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 286
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 150145,
+      "bggName": "Skull King",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "트릭테이킹",
+        "베팅"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-047",
+      "title": "스코프: 스탈린그라드",
+      "year": 2020,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.53,
+      "ratings": {
+        "bgg": 6.80361,
+        "boardlife": 7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 9002
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 309297,
+      "bggName": "SCOPE Stalingrad",
+      "availability": "in_hand",
+      "genre": "전쟁",
+      "mechanics": [
+        "추리",
+        "카드 운용"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-048",
+      "title": "스코프: 유보트",
+      "year": 2023,
+      "players": {
+        "min": 2,
+        "max": 2,
+        "recommended": []
+      },
+      "weight": 2.14,
+      "ratings": {
+        "bgg": 7.27464,
+        "boardlife": 7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 11148
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 372243,
+      "bggName": "SCOPE U-boot",
+      "availability": "in_hand",
+      "genre": "전쟁",
+      "mechanics": [
+        "추리",
+        "카드 운용"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-049",
+      "title": "스코프: 판처",
+      "year": 2023,
+      "players": {
+        "min": 2,
+        "max": 2,
+        "recommended": []
+      },
+      "weight": 2.14,
+      "ratings": {
+        "bgg": 7.24078,
+        "boardlife": 7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 13506
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 394340,
+      "bggName": "SCOPE Panzer",
+      "availability": "in_hand",
+      "genre": "전쟁",
+      "mechanics": [
+        "추리",
+        "카드 운용"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-050",
+      "title": "스타워즈: 리벨리온",
+      "year": 2016,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": [],
+        "supported": [
+          2,
+          3,
+          4
+        ],
+        "note": "2인 대결, 3~4인 팀전 (3인은 제국군 2명·반란군 1명)"
+      },
+      "weight": 3.75,
+      "ratings": {
+        "bgg": 8.4217,
+        "boardlife": 8.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 10
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 180,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 187645,
+      "bggName": "Star Wars: Rebellion",
+      "availability": "in_hand",
+      "genre": "전쟁",
+      "mechanics": [
+        "비대칭 능력",
+        "지역 영향력"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-051",
+      "title": "스틱스택",
+      "year": 2016,
+      "players": {
+        "min": 2,
+        "max": 99,
+        "recommended": []
+      },
+      "weight": 1,
+      "ratings": {
+        "bgg": 6.49334,
+        "boardlife": 6.7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 8660
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 15,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 204734,
+      "bggName": "Stick Stack",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "손재주",
+        "균형 잡기"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-052",
+      "title": "스파이시",
+      "year": 2020,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.33,
+      "ratings": {
+        "bgg": 7.14092,
+        "boardlife": 7.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 877
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 299169,
+      "bggName": "Spicy",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "블러핑",
+        "심리전"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-053",
+      "title": "스페이스 크루",
+      "year": 2019,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.96,
+      "ratings": {
+        "bgg": 7.74381,
+        "boardlife": 8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 98
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 284083,
+      "bggName": "The Crew: The Quest for Planet Nine",
+      "availability": "in_hand",
+      "genre": "협력",
+      "mechanics": [
+        "트릭테이킹",
+        "핸드 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-054",
+      "title": "스피크이지",
+      "year": 2025,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 4.44,
+      "ratings": {
+        "bgg": 8.40275,
+        "boardlife": 7.5,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 176
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 375459,
+      "bggName": "Speakeasy",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "일꾼 놓기",
+        "지역 영향력"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-055",
+      "title": "시타델",
+      "year": 2000,
+      "players": {
+        "min": 2,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 2.05,
+      "ratings": {
+        "bgg": 7.05282,
+        "boardlife": 7.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 594
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 40,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 478,
+      "bggName": "Citadels",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "역할 선택",
+        "심리전"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-056",
+      "title": "실리카우",
+      "year": 2018,
+      "players": {
+        "min": 3,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.13,
+      "ratings": {
+        "bgg": 6.4709,
+        "boardlife": 6.6,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 7761
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 261262,
+      "bggName": "Blöde Kuh",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "핸드 관리"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-057",
+      "title": "아르낙의 잊혀진 유적",
+      "year": 2020,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.93,
+      "ratings": {
+        "bgg": 8.08594,
+        "boardlife": 8.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 29
+      },
+      "expansions": [
+        {
+          "name": "탐험 대장",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 60,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 312484,
+      "bggName": "Lost Ruins of Arnak",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "덱 빌딩",
+        "일꾼 놓기"
+      ],
+      "summary": "덱 빌딩과 일꾼 놓기를 조합해 유적을 탐험하는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-058",
+      "title": "아임 더 보스",
+      "year": 1994,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.96,
+      "ratings": {
+        "bgg": 6.77061,
+        "boardlife": 7.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1980
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 60,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 115,
+      "bggName": "I'm the Boss!",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "협상",
+        "경매"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-059",
+      "title": "아크 노바",
+      "year": 2021,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.79,
+      "ratings": {
+        "bgg": 8.53866,
+        "boardlife": 8.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2
+      },
+      "expansions": [
+        {
+          "name": "마린 월드",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": "./images/covers/ark-nova.webp",
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 342942,
+      "bggName": "Ark Nova",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "엔진 빌딩",
+        "카드 드래프팅"
+      ],
+      "summary": "동물원 지도를 채우며 동물과 후원 카드를 연계하는 전략 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-060",
+      "title": "알케미스트",
+      "year": 2014,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.92,
+      "ratings": {
+        "bgg": 7.63708,
+        "boardlife": 7.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 182
+      },
+      "expansions": [
+        {
+          "name": "왕의 골렘",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 161970,
+      "bggName": "Alchemists",
+      "availability": "in_hand",
+      "genre": "추리",
+      "mechanics": [
+        "추론",
+        "일꾼 놓기"
+      ],
+      "summary": "재료의 성질을 실험하고 추론해 물약의 비밀을 밝혀내는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-061",
+      "title": "야단법석 달리기",
+      "year": 2025,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.19,
+      "ratings": {
+        "bgg": 7.71602,
+        "boardlife": 7.7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 247
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 454103,
+      "bggName": "Magical Athlete",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "레이스",
+        "주사위"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-062",
+      "title": "에친스톤의 용들",
+      "year": 2022,
+      "players": {
+        "min": 1,
+        "max": 1,
+        "recommended": []
+      },
+      "weight": 2.4,
+      "ratings": {
+        "bgg": 7.87768,
+        "boardlife": 6.5,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2064
+      },
+      "expansions": [
+        {
+          "name": "공성전",
+          "availability": "in_hand"
+        },
+        {
+          "name": "노스베일",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 367086,
+      "bggName": "Dragons of Etchinstone",
+      "availability": "in_hand",
+      "genre": "대결",
+      "mechanics": [
+        "덱 구성",
+        "핸드 관리"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-063",
+      "title": "엔데버: 심해",
+      "year": 2024,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.94,
+      "ratings": {
+        "bgg": 8.20486,
+        "boardlife": 8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 60
+      },
+      "expansions": [
+        {
+          "name": "미지의 바다",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 367966,
+      "bggName": "Endeavor: Deep Sea",
+      "availability": "in_hand",
+      "genre": "협력",
+      "mechanics": [
+        "일꾼 놓기",
+        "시나리오"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-064",
+      "title": "엘도라도",
+      "year": 2017,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.94,
+      "ratings": {
+        "bgg": 7.72204,
+        "boardlife": 7.5,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 120
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 60,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 217372,
+      "bggName": "The Quest for El Dorado",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "덱 빌딩",
+        "레이스"
+      ],
+      "summary": "덱을 강화하며 보물에 도달하고 돌아오는 경주 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-065",
+      "title": "여섯불꽃",
+      "year": 2023,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.38,
+      "ratings": {
+        "bgg": 6.9303,
+        "boardlife": 7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 9582
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 410338,
+      "bggName": "六華 (Rikka)",
+      "availability": "in_hand",
+      "genre": "추상",
+      "mechanics": [
+        "핸드 관리",
+        "패턴 만들기"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-066",
+      "title": "옛날 옛적에",
+      "year": 1993,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.37,
+      "ratings": {
+        "bgg": 6.35127,
+        "boardlife": 6.7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2603
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 1234,
+      "bggName": "Once Upon a Time: The Storytelling Card Game",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "스토리텔링",
+        "핸드 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-067",
+      "title": "오딘을 위하여",
+      "year": 2016,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.87,
+      "ratings": {
+        "bgg": 8.15968,
+        "boardlife": 8.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 26
+      },
+      "expansions": [
+        {
+          "name": "노르웨이 사람들",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 177736,
+      "bggName": "A Feast for Odin",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "일꾼 놓기",
+        "자원 관리"
+      ],
+      "summary": "바이킹 공동체의 여러 행동을 조합해 자신의 영역을 발전시키는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-068",
+      "title": "와인 셀러",
+      "year": 2025,
+      "players": {
+        "min": 1,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.63,
+      "ratings": {
+        "bgg": 7.01097,
+        "boardlife": 6.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2878
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 411033,
+      "bggName": "Wine Cellar",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "트릭테이킹"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-069",
+      "title": "왓츠 잇 투 야",
+      "year": 2003,
+      "players": {
+        "min": 3,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.2,
+      "ratings": {
+        "bgg": 6.57923,
+        "boardlife": 6.7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 9485
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 5772,
+      "bggName": "What's It to Ya?",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "순위 추측",
+        "토론"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-070",
+      "title": "월링 위치크래프트",
+      "year": 2021,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.8,
+      "ratings": {
+        "bgg": 7.17659,
+        "boardlife": 7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1999
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 335275,
+      "bggName": "Whirling Witchcraft",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "동시 행동",
+        "자원 교환"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-071",
+      "title": "이터널 덱스",
+      "year": 2025,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.82,
+      "ratings": {
+        "bgg": 8.16801,
+        "boardlife": 6.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 357
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 424981,
+      "bggName": "Eternal Decks",
+      "availability": "preordered",
+      "genre": "협력",
+      "mechanics": [
+        "덱 빌딩",
+        "핸드 관리"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-072",
+      "title": "이터널 세븐스",
+      "year": 2026,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.13,
+      "ratings": {
+        "bgg": 7.59021,
+        "boardlife": 7.6,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 6233
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 467816,
+      "bggName": "Eternal Sevens",
+      "availability": "preordered",
+      "genre": "가족",
+      "mechanics": [
+        "트릭테이킹"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-073",
+      "title": "자메이카",
+      "year": 2007,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.66,
+      "ratings": {
+        "bgg": 7.05519,
+        "boardlife": 6.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 657
+      },
+      "expansions": [
+        {
+          "name": "더 크루",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 60,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 28023,
+      "bggName": "Jamaica",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "레이스",
+        "주사위"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-074",
+      "title": "저스트 원!",
+      "year": 2018,
+      "players": {
+        "min": 3,
+        "max": 7,
+        "recommended": []
+      },
+      "weight": 1.04,
+      "ratings": {
+        "bgg": 7.58652,
+        "boardlife": 7.6,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 159
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 254640,
+      "bggName": "Just One",
+      "availability": "in_hand",
+      "genre": "협력",
+      "mechanics": [
+        "단어 연상",
+        "추리"
+      ],
+      "summary": "한 단어의 힌트로 팀원의 정답을 이끌어내는 협력 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-075",
+      "title": "전국: 첫 번째 제국",
+      "year": 2023,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 3.81,
+      "ratings": {
+        "bgg": 7.94619,
+        "boardlife": 7.6,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1517
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 381819,
+      "bggName": "Zhanguo: The First Empire",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "지역 영향력",
+        "핸드 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-076",
+      "title": "정령섬",
+      "year": 2017,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 4.08,
+      "ratings": {
+        "bgg": 8.33777,
+        "boardlife": 8.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 11
+      },
+      "expansions": [
+        {
+          "name": "가지와 발톱",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 162886,
+      "bggName": "Spirit Island",
+      "availability": "in_hand",
+      "genre": "협력",
+      "mechanics": [
+        "핸드 관리",
+        "비대칭 능력"
+      ],
+      "summary": "각기 다른 정령 능력으로 섬을 침략하는 세력을 막는 협력 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-077",
+      "title": "제니스",
+      "year": 2025,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": [],
+        "supported": [
+          2,
+          4
+        ],
+        "note": "2인 대결 또는 4인 팀전"
+      },
+      "weight": 2.31,
+      "ratings": {
+        "bgg": 7.97174,
+        "boardlife": 7.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 412
+      },
+      "expansions": [
+        {
+          "name": "미니 확장 비밀요원",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 424219,
+      "bggName": "Zenith",
+      "availability": "in_hand",
+      "genre": "대결",
+      "mechanics": [
+        "지역 영향력",
+        "카드 드래프팅"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-078",
+      "title": "젝스님트",
+      "year": 1994,
+      "players": {
+        "min": 2,
+        "max": 10,
+        "recommended": []
+      },
+      "weight": 1.19,
+      "ratings": {
+        "bgg": 6.98609,
+        "boardlife": 7.5,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 672
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 45,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 432,
+      "bggName": "Take 5",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "핸드 관리",
+        "위험 감수"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-079",
+      "title": "젠가",
+      "year": 1983,
+      "players": {
+        "min": 2,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.1,
+      "ratings": {
+        "bgg": 5.66628,
+        "boardlife": 5.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 10607
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 2452,
+      "bggName": "Jenga",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "손재주",
+        "균형 잡기"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-080",
+      "title": "카리바 스페셜 에디션",
+      "year": 2010,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.06,
+      "ratings": {
+        "bgg": 7.024,
+        "boardlife": 6.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1876
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 84732,
+      "bggName": "Kariba",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "세트 컬렉션",
+        "핸드 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-081",
+      "title": "카탄",
+      "year": 1995,
+      "players": {
+        "min": 3,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.29,
+      "ratings": {
+        "bgg": 7.08929,
+        "boardlife": 7.5,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 624
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 13,
+      "bggName": "Catan",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "자원 관리",
+        "교역"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-082",
+      "title": "캐스캐디아",
+      "year": 2021,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.85,
+      "ratings": {
+        "bgg": 7.87551,
+        "boardlife": 7.7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 64
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 40,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 295947,
+      "bggName": "Cascadia",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "타일 놓기",
+        "패턴 만들기"
+      ],
+      "summary": "동물 서식지를 타일로 만들고 서식 패턴에 따라 점수를 얻는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-083",
+      "title": "커피 러시",
+      "year": 2023,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.82,
+      "ratings": {
+        "bgg": 7.07339,
+        "boardlife": 6.6,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 1218
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 377061,
+      "bggName": "Coffee Rush",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "일꾼 놓기",
+        "주문 완성"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-084",
+      "title": "코드네임: 픽처스",
+      "year": 2016,
+      "players": {
+        "min": 2,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.23,
+      "ratings": {
+        "bgg": 7.17076,
+        "boardlife": 7.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 517
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 198773,
+      "bggName": "Codenames: Pictures",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "단어 연상",
+        "팀전"
+      ],
+      "summary": "그림 속 단서를 하나의 단어로 연결해 팀원이 맞히게 하는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-085",
+      "title": "크라스 카리어트",
+      "year": 2018,
+      "players": {
+        "min": 3,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.41,
+      "ratings": {
+        "bgg": 7.01634,
+        "boardlife": 7.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2316
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 243430,
+      "bggName": "Dealt!",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "트릭테이킹"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-086",
+      "title": "킹 오브 도쿄: 오리진",
+      "year": 2024,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.33,
+      "ratings": {
+        "bgg": 7.25536,
+        "boardlife": 6,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 5919
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 403240,
+      "bggName": "King of Tokyo: Origins",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "주사위",
+        "위험 감수"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-087",
+      "title": "타코 캣 고트 치즈 피자",
+      "year": 2018,
+      "players": {
+        "min": 2,
+        "max": 8,
+        "recommended": []
+      },
+      "weight": 1.04,
+      "ratings": {
+        "bgg": 6.44007,
+        "boardlife": 6.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2474
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 15,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 253664,
+      "bggName": "Taco Cat Goat Cheese Pizza",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "순발력",
+        "패턴 인식"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-088",
+      "title": "탑텐TV 시트콤",
+      "year": 2025,
+      "players": {
+        "min": 4,
+        "max": 9,
+        "recommended": []
+      },
+      "weight": 1,
+      "ratings": {
+        "bgg": 7.71299,
+        "boardlife": 7.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 5516
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": null,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 437938,
+      "bggName": "Top Ten Adventures",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "협력",
+        "스토리텔링"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "game-089",
+      "title": "텀블링 다이스",
+      "year": 2004,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 1.04,
+      "ratings": {
+        "bgg": 7.27191,
+        "boardlife": 7.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 913
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 16747,
+      "bggName": "Tumblin' Dice",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "손재주",
+        "점수 경쟁"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-090",
+      "title": "티츄",
+      "year": 1991,
+      "players": {
+        "min": 4,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.34,
+      "ratings": {
+        "bgg": 7.57132,
+        "boardlife": 7.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 256
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 60,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 215,
+      "bggName": "Tichu",
+      "availability": "in_hand",
+      "genre": "대결",
+      "mechanics": [
+        "팀전",
+        "트릭테이킹"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-091",
+      "title": "파워그리드",
+      "year": 2004,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 3.25,
+      "ratings": {
+        "bgg": 7.79552,
+        "boardlife": 7.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 76
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 120,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 2651,
+      "bggName": "Power Grid",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "경매",
+        "네트워크 구축"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-092",
+      "title": "페루도",
+      "year": 1800,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.25,
+      "ratings": {
+        "bgg": 6.93304,
+        "boardlife": 6.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 878
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 45,
+      "bggName": "Liar's Dice",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "블러핑",
+        "주사위"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-093",
+      "title": "펭귄파티",
+      "year": 2008,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.11,
+      "ratings": {
+        "bgg": 6.65541,
+        "boardlife": 7.3,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2887
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 20,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 56933,
+      "bggName": "Penguin Party",
+      "availability": "in_hand",
+      "genre": "가족",
+      "mechanics": [
+        "핸드 관리",
+        "눈치 싸움"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-094",
+      "title": "푸에르토리코 1897",
+      "year": 2022,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 3.02,
+      "ratings": {
+        "bgg": 7.71827,
+        "boardlife": 7.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": null
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 90,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 367272,
+      "bggName": "Puerto Rico 1897",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "역할 선택",
+        "자원 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-095",
+      "title": "하나비: 거대한 불꽃",
+      "year": 2015,
+      "players": {
+        "min": 2,
+        "max": 5,
+        "recommended": []
+      },
+      "weight": 1.69,
+      "ratings": {
+        "bgg": 7.63113,
+        "boardlife": 7.1,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": null
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 290357,
+      "bggName": "Hanabi Deluxe: What a Show!",
+      "availability": "in_hand",
+      "genre": "협력",
+      "mechanics": [
+        "추리",
+        "핸드 관리"
+      ],
+      "summary": "자신의 패를 모두 보여줄 수 없는 상태에서 협력해 불꽃을 완성하는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-096",
+      "title": "하트 오브 크라운",
+      "year": 2011,
+      "players": {
+        "min": 2,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.52,
+      "ratings": {
+        "bgg": 7.52374,
+        "boardlife": 7.7,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 2618
+      },
+      "expansions": [
+        {
+          "name": "극동변방령",
+          "availability": "in_hand"
+        }
+      ],
+      "status": "owned",
+      "cover": null,
+      "playtime": 45,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 131904,
+      "bggName": "Heart of Crown",
+      "availability": "in_hand",
+      "genre": "전략",
+      "mechanics": [
+        "덱 빌딩",
+        "핸드 관리"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-097",
+      "title": "할리갈리",
+      "year": 1990,
+      "players": {
+        "min": 2,
+        "max": 6,
+        "recommended": []
+      },
+      "weight": 1.02,
+      "ratings": {
+        "bgg": 5.79935,
+        "boardlife": 6.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 8158
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 15,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 2944,
+      "bggName": "Halli Galli",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "순발력",
+        "패턴 인식"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-098",
+      "title": "행성 X를 찾아서",
+      "year": 2020,
+      "players": {
+        "min": 1,
+        "max": 4,
+        "recommended": []
+      },
+      "weight": 2.43,
+      "ratings": {
+        "bgg": 7.88008,
+        "boardlife": 7.8,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 122
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 60,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 279537,
+      "bggName": "The Search for Planet X",
+      "availability": "in_hand",
+      "genre": "추리",
+      "mechanics": [
+        "추론",
+        "정보 조합"
+      ],
+      "summary": "제한된 질문으로 숨겨진 행성 X의 위치를 추론하는 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-099",
+      "title": "힛스터",
+      "year": 2022,
+      "players": {
+        "min": 2,
+        "max": 10,
+        "recommended": []
+      },
+      "weight": 1.01,
+      "ratings": {
+        "bgg": 7.50519,
+        "boardlife": 7.2,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 474
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 318243,
+      "bggName": "Hitster",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "음악 퀴즈",
+        "연대기 배열"
+      ],
+      "summary": "노래를 듣고 발표 연도를 추측해 시간순으로 배열하는 파티 게임.",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-100",
+      "title": "힛스터: K-POP",
+      "year": 2026,
+      "players": {
+        "min": 2,
+        "max": 10,
+        "recommended": []
+      },
+      "weight": 1,
+      "ratings": {
+        "bgg": 7.41,
+        "boardlife": 6.9,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": null
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 473982,
+      "bggName": "Hitster: K-POP",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "음악 퀴즈",
+        "연대기 배열"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    },
+    {
+      "id": "game-101",
+      "title": "Cards Against Humanity",
+      "year": 2009,
+      "players": {
+        "min": 4,
+        "max": 30,
+        "recommended": []
+      },
+      "weight": 1.17,
+      "ratings": {
+        "bgg": 5.68969,
+        "boardlife": null,
+        "bggUpdatedAt": "2026-12-22",
+        "bggRank": 19983
+      },
+      "expansions": [],
+      "status": "owned",
+      "cover": null,
+      "playtime": 30,
+      "tags": [],
+      "personalRating": null,
+      "comment": "",
+      "bggId": 50381,
+      "bggName": "Cards Against Humanity",
+      "availability": "in_hand",
+      "genre": "파티",
+      "mechanics": [
+        "문장 완성",
+        "투표"
+      ],
+      "summary": "",
+      "playtimeSource": "approximate"
+    }
+  ]
+}

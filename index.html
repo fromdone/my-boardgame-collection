@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e7">
+  <meta name="description" content="재준의 보드게임 컬렉션. 오늘 함께 할 게임을 골라보세요.">
+  <title>보드게임 선반</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="보드게임 선반 홈">
+      <span class="brand-mark" aria-hidden="true">⚄</span>
+      <span>보드게임 선반</span>
+    </a>
+    <span class="header-note">친구들과 고르는 오늘의 한 판</span>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">내가 모은 게임들 <span class="eyebrow-line"></span> 오늘의 한 판</p>
+        <h1 id="hero-title">게임 고르는 시간도<br><em>게임처럼 즐겁게.</em></h1>
+        <p class="hero-description">오늘은 어떤 게임을 해볼까?</p>
+        <a class="hero-link" href="#collection">오늘의 게임 고르기 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-card art-card-back"></div>
+        <div class="art-card art-card-front"><span class="art-star">✳</span><span class="art-dice">⚄</span></div>
+        <div class="table-token token-one">2</div>
+        <div class="table-token token-two">4</div>
+        <div class="table-token token-three">6</div>
+      </div>
+    </section>
+
+    <section id="collection" class="collection" aria-labelledby="collection-title">
+      <div class="section-topline"><span>01 / 내 게임 선반</span><span class="topline-stroke"></span><span id="total-count">—개 게임</span></div>
+      <div class="section-heading">
+        <div>
+          <h2 id="collection-title">오늘의 게임을 골라보자<span class="title-dot">.</span></h2>
+          <p>내 선반의 게임을 조건에 맞게 살펴보고 마음에 드는 한 판을 열어봐.</p>
+        </div>
+        <div class="random-action"><button id="random-button" class="random-button" type="button" title="현재 검색·인원·난이도 조건에 맞는 게임 중 하나를 무작위로 엽니다">⚄&nbsp; 게임 하나 무작위로 뽑기</button><small>현재 조건에 맞는 게임 중 하나를 뽑아요</small></div>
+      </div>
+
+      <div class="quick-pick" aria-label="빠른 인원 선택">
+        <div class="quick-pick-label"><span class="quick-icon" aria-hidden="true">♟</span><div><strong>오늘은 몇 명이서?</strong><small>인원을 고르면 바로 맞는 게임만 보여줄게</small></div></div>
+        <div class="quick-options" role="group" aria-label="빠른 인원 선택">
+          <button type="button" class="quick-option" data-players="2" aria-pressed="false">2명</button>
+          <button type="button" class="quick-option" data-players="3" aria-pressed="false">3명</button>
+          <button type="button" class="quick-option" data-players="4" aria-pressed="false">4명</button>
+          <button type="button" class="quick-option" data-players="5" aria-pressed="false">5명</button>
+        </div>
+      </div>
+
+      <div class="filters" role="search" aria-label="게임 찾기">
+        <label class="filter search-filter">
+          <span class="filter-label">게임 이름</span>
+          <span class="search-input-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="한글명 또는 영문명 검색" autocomplete="off"></span>
+        </label>
+        <label class="filter">
+          <span class="filter-label">플레이 인원</span>
+          <select id="players">
+            <option value="">전체 인원</option>
+            <option value="1">혼자</option>
+            <option value="2">2명</option>
+            <option value="3">3명</option>
+            <option value="4">4명</option>
+            <option value="5">5명</option>
+            <option value="6">6명</option>
+            <option value="7">7명</option>
+            <option value="8">8명</option>
+            <option value="9">9명 이상 가능한 게임</option>
+          </select>
+        </label>
+        <label class="filter">
+          <span class="filter-label">난이도 <small>BGG 웨이트</small></span>
+          <select id="difficulty">
+            <option value="">전체 난이도</option>
+            <option value="light">가볍게 · 2 미만</option>
+            <option value="medium">적당히 · 2–3 미만</option>
+            <option value="heavy">진득하게 · 3–4 미만</option>
+            <option value="expert">도전적으로 · 4 이상</option>
+          </select>
+        </label>
+        <label class="filter">
+          <span class="filter-label">장르</span>
+          <select id="genre"><option value="">전체 장르</option></select>
+        </label>
+        <label class="filter">
+          <span class="filter-label">메커니즘</span>
+          <select id="mechanic"><option value="">전체 메커니즘</option></select>
+        </label>
+
+      </div>
+
+      <div class="results-line"><span id="result-count" aria-live="polite">게임을 불러오는 중…</span><div class="results-actions"><label class="sort-control" for="sort"><span>정렬</span><select id="sort" aria-label="게임 정렬"><option value="name">이름순</option><option value="name-desc">이름 역순</option><option value="weight-desc">난이도 높은순</option><option value="weight-asc">난이도 낮은순</option><option value="bgg-desc">평점순</option><option value="year-desc">출시년도 최신순</option><option value="year-asc">출시년도 오래된순</option></select></label><button id="reset-button" class="reset-button" type="button" hidden>필터 초기화 ↺</button><div class="view-switch" role="group" aria-label="게임 보기 방식"><button class="view-button" type="button" data-view="grid" aria-pressed="true">▦ 카드</button><button class="view-button" type="button" data-view="list" aria-pressed="false">☷ 목록</button></div></div></div>
+      <div id="game-grid" class="game-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">✳</span><h3>이 조건에 맞는 게임이 없네.</h3><p>인원이나 난이도를 바꿔서 다시 찾아보자.</p><button id="empty-reset" type="button">전체 게임 보기</button></div>
+      <div id="load-error" class="empty-state" hidden><span aria-hidden="true">!</span><h3>목록을 불러오지 못했어.</h3><p>사이트를 새로고침해 줘. 로컬에서는 웹 서버를 실행해야 해.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>⚄ &nbsp; 보드게임 선반</span><span>좋은 게임, 좋은 사람, 또 한 판.</span></footer>
+
+  <dialog id="game-dialog" class="game-dialog" aria-labelledby="dialog-title">
+    <button id="dialog-close" class="dialog-close" type="button" aria-label="상세 닫기"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 5 19 19M19 5 5 19"/></svg></button>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
